@@ -1,0 +1,12 @@
+{{/* 只有页面设置了 hideMainMenu = true 时，才应用下面的样式。 */}}
+{{ if .Params.hideMainMenu }}
+  <style>
+    /* 桌面菜单：隐藏不包含搜索按钮的菜单项。 */
+    header > nav > ul > li:not(:has(button[id^="search-button"])),
+    /* 手机菜单：保留第一项（关闭按钮）和包含搜索按钮的菜单项。 */
+    header #menu-wrapper ul > li:not(:first-child):not(:has(button[id^="search-button"])) {
+      /* !important 确保这条隐藏规则覆盖 Congo 主题的显示样式。 */
+      display: none !important;
+    }
+  </style>
+{{ end }}

@@ -21,6 +21,5 @@ My name is Bolin. I'm documenting my learning and notes on this website, where I
 
 <div style="height: 50px;"></div>
 
-
 <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.js"></script>
 <script src="/js/learn3.js"></script>
