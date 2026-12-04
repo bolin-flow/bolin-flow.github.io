@@ -10,3 +10,21 @@
     }
   </style>
 {{ end }}
+
+{{/* 只调整 About 栏目首页的文章列表；文章页面不受影响。 */}}
+{{ if and .IsSection (eq .Section "about") }}
+  <style>
+    /* 控制标题区域的最大宽度；屏幕较窄时自动换行。 */
+    main section:has(> article) {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 42rem;
+      gap: 0 1rem;
+    }
+
+    /* 将最后一篇文章推到标题区域的右边。 */
+    main section:has(> article) > article:last-child {
+      margin-inline-start: auto;
+    }
+  </style>
+{{ end }}

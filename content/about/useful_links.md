@@ -1,6 +1,6 @@
 +++
 title = "📎 Useful Links"
-date = 2022-01-25
+date = 2025-01-25
 summary = "Useful links for reviewing or contamplations."
 showReadingTime = false
 showEdit = false
@@ -8,6 +8,7 @@ showDate = false
 showTableOfContents =  true
 showBreadcrumbs = true
 showAuthor = true
+weight = 2
 +++
 
 ## Derek Sivers Tech Blogs 
