@@ -1,5 +1,7 @@
 +++
 title = "李波霖"
+linkTitle = "中文介绍"
+headerTitle = "主页"
 date = 2026-12-04
 description = "Bolin Li 的个人简历，以及数据科学、AI 与创意编程相关的作品。"
 url = "/resume/zh/"
