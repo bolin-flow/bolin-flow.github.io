@@ -11,6 +11,48 @@
   </style>
 {{ end }}
 
+{{/* 简历中的指定内容显示为卡片，鼠标悬停时加深阴影。 */}}
+{{ if .Params.resumeCards }}
+  <style>
+    .resume-card {
+      background: rgba(153, 151, 154, 0.12);
+      border-radius: 0.5rem;
+      padding: 0.2rem 1.25rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: box-shadow 0.2s ease;
+    }
+    .resume-card:hover {
+      box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+    }
+    .resume-card ul { margin: 0; }
+  </style>
+{{ end }}
+
+{{/* 大屏幕上让简历正文占用更多空间，目录保持在右侧。 */}}
+{{ if .Params.wideResumeContent }}
+  <style>
+    @media (min-width: 1024px) {
+      #main-content section.prose:has(> div > .toc) > div:last-child {
+        /* 正文最大宽度；改为例如 50rem 可以限制文本框的宽度。 */
+        max-width: 50rem;
+      }
+      #main-content section.prose > div:has(> .toc) {
+        /* 目录宽度；减小此值可以给正文更多空间。 */
+        flex: 0 0 17rem;
+      }
+    }
+  </style>
+{{ end }}
+
+{{/* 页面启用 hideTocOnMobile 时，在目录变为上下排列前隐藏它。 */}}
+{{ if .Params.hideTocOnMobile }}
+  <style>
+    @media (max-width: 1023px) {
+      #main-content section.prose > div:has(> .toc) { display: none; }
+    }
+  </style>
+{{ end }}
+
 {{/* 只调整 About 栏目首页的文章列表；文章页面不受影响。 */}}
 {{ if and .IsSection (eq .Section "about") }}
   <style>

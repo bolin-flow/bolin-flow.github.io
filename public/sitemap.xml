@@ -3,6 +3,20 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
     
+      <url>
+            <loc>http://localhost:1313/resume/zh/</loc>
+            <lastmod>2026-12-04T00:00:00+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/about/useful_links/</loc>
+            <lastmod>2025-01-25T00:00:00+00:00</lastmod>
+          </url>
+    
+  
+    
   
     
       <url>
@@ -113,13 +127,6 @@
       <url>
             <loc>http://localhost:1313/developing/interactive_visual/</loc>
             <lastmod>2024-07-02T12:16:56-04:00</lastmod>
-          </url>
-    
-  
-    
-      <url>
-            <loc>http://localhost:1313/about/useful_links/</loc>
-            <lastmod>2022-01-25T00:00:00+00:00</lastmod>
           </url>
     
   

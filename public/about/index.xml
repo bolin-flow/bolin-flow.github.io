@@ -7,12 +7,19 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>@copyright 2024 Bolin</copyright>
-    <lastBuildDate>Tue, 25 Jan 2022 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/about/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>📎 Some Useful Links</title>
+      <title>李波霖</title>
+      <link>http://localhost:1313/resume/zh/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/resume/zh/</guid>
+      <description>libolin11203203@gmail.</description>
+    </item>
+    <item>
+      <title>📎 Useful Links</title>
       <link>http://localhost:1313/about/useful_links/</link>
-      <pubDate>Tue, 25 Jan 2022 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 25 Jan 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/about/useful_links/</guid>
       <description>Useful links for reviewing or contamplations.</description>
     </item>

@@ -10,6 +10,12 @@ hideMainMenu = true
 # 隐藏页面底部自动生成的上一篇／下一篇链接。
 hideArticlePagination = true
 showTableOfContents = true
+# 屏幕宽度小于 1024px 时隐藏目录，较宽屏幕仍然显示。
+hideTocOnMobile = true
+# 为指定的工作经历内容启用卡片样式。
+resumeCards = true
+# 宽屏时扩展正文宽度，并为右侧目录留出空间。
+wideResumeContent = true
 weight = 1
 
 [resume]
@@ -23,30 +29,49 @@ timelineTitle = "项目时间线"
 +++
 
 
-邮箱：[libolin11203203@gmail.com](mailto:libolin11203203@gmail.com) · [LinkedIn](http://www.linkedin.com/in/bolinli) · [GitHub](https://github.com/bolin0812)
+<!-- 联系方式两端对齐，屏幕较窄时自动换行。 -->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem;">
+  <span><a href="mailto:libolin11203203@gmail.com">libolin11203203@gmail.com</a></span>
+  <a href="http://www.linkedin.com/in/bolinli">LinkedIn</a>
+  <a href="https://github.com/bolin0812">GitHub</a>
+</div>
 
 ## 📂 工作经历
 
-### [Zinnia Tech Solutions](https://zinnia.com/) · 首席数据科学家（Principal Data Scientist）
+### [Zinnia 金融科技](https://zinnia.com/) 
+
+
+首席数据科学家（Principal Data Scientist）
 
 2023年11月
 
-- 面向保险呼叫中心开发并部署通话主题模型，实现通话分类、主题提取和摘要生成。
-- 处理海量语音数据，识别客户意图，开发意图识别与应答模型，为客服提供应答建议。
-- 面向金融虚拟助手及客服场景，开发基于 RAG 的问答应用，结合关键词模型和 LLM，降低生成幻觉的风险。
-- 利用通话语音数据分析情绪唤醒度和客户、客服的情绪状态，为服务质量评估提供辅助指标。
-- 与产品经理及管理团队明确项目范围和评估基线，协同软件及数据工程团队完成模型部署、监控和维护。
+<div class="resume-card">
+  <ul>
+    <li>面向保险呼叫中心开发并部署通话主题模型，实现通话分类、主题提取和摘要生成。</li>
+    <li>处理海量语音数据，识别客户意图，开发意图识别与应答模型，为客服提供应答建议。</li>
+    <li>面向金融虚拟助手及客服场景，开发基于 RAG 的问答应用，结合关键词模型和 LLM，降低生成幻觉的风险。</li>
+    <li>利用通话语音数据分析情绪唤醒度和客户、客服的情绪状态，为服务质量评估提供辅助指标。</li>
+    <li>与产品经理及管理团队明确项目范围和评估基线，协同软件及数据工程团队完成模型部署、监控和维护。</li>
+  </ul>
+</div>
 
-### 加拿大国家银行 · 高级 AI 数据科学家（Senior AI Scientist）
+### 加拿大国家银行 
+
+高级 AI 数据科学家（Senior AI Scientist）
 
 2021.02 – 2023.11
+<div class="resume-card">
+ <ul>
+<li> 面向金融、运营、财务、信贷等团队开展 AI 项目，参与高风险模型验证及全银行 AI 治理规范建设</li>
+<li>为模型监控系统设计并部署统计指标，训练视觉模型，对数据漂移、模型性能漂移及异常变化进行预警。</li>
+<li>为房贷业务团队开发并落地混合建模方案，为金融交易团队优化视觉模型，用于评估目标上市企业的客流量。</li>
+<li>参与财务对账系统和模型的相关专利工作，指导初级数据科学家开展项目规划、实验设计及代码审查。</li>
+</ul>
+</div>
 
-- 面向金融、运营、财务、信贷等团队开展 AI 项目，参与高风险模型验证及全银行 AI 治理规范建设。
-- 为模型监控系统设计并部署统计指标，训练视觉模型，对数据漂移、模型性能漂移及异常变化进行预警。
-- 为房贷业务团队开发并落地混合建模方案，为金融交易团队优化视觉模型，用于评估目标上市企业的客流量。
-- 参与财务对账系统和模型的相关专利工作，指导初级数据科学家开展项目规划、实验设计及代码审查。
+### 加拿大国家银行 
 
-### 加拿大国家银行 · AI 数据科学家（AI Scientist）
+AI 数据科学家（AI Scientist）
 
 2019.02 – 2021.02
 
@@ -56,7 +81,9 @@ timelineTitle = "项目时间线"
 - 交付运营流程挖掘解决方案，优化运营团队工作流，并为内部运营团队识别瓶颈。
 - 领导多个项目的模型开发与优化，监控模型表现，制定迭代和改进工作。
 
-### 加拿大航空 · 运力管理分析师（Capacity Management Analyst）
+### 加拿大航空 
+
+运力管理分析师（Capacity Management Analyst）
 
 2018.05 – 2019.05
 
@@ -65,7 +92,7 @@ timelineTitle = "项目时间线"
 - 集成用于监控和可视化数据质量的脚本，并将优化后的异常值检测模块集成到预测系统中。
 - 实现数据处理和数据可视化仪表盘的自动生成，大幅提升货运调度团队的工作效率。
 
-## 📚 教育背景
+## 📚 学术经验
 
 ### 康考迪亚大学 · [约翰·莫尔森商学院（John Molson School of Business）](https://www.concordia.ca/jmsb.html)
 
@@ -85,7 +112,7 @@ timelineTitle = "项目时间线"
 
 ## 🧰 技能工具箱
 
-- **数据科学项目：** RAG、LLM、意图识别、分层主题模型、银行对账模型、数据监控系统、信用风险、数据漂移检测、抵押贷款续约以及视觉目标检测等。
+- **数据科学项目：** AI客服系统、AI培训系统、语言意图识别、分层主题模型、财务对账模型、数据监控系统、信用风险、数据漂移检测、抵押贷款续约以及视觉目标检测等。
 - **机器学习与统计方法：** Sentence Transformers、降维、聚类算法、分类模型、定制回归模型、时间序列预测、预训练大型模型微调、统计检验等。
-- **工具与库：** 使用 uv、Pytest 和 pre-commit 开发 Python 库，并与工程师协作进行容器化及部署工作；开发运用 BERTopic、KeyBERT、LlamaIndex、Ollama、LangChain、PyTorch、Keras、PySpark、Streamlit、JavaScript 等。
+- **工具与库：** 使用 uv、Pytest 和 pre-commit 开发 Python 库，并与工程师协作进行容器化及部署工作；开发运用 BERTopic、KeyBERT、LlamaIndex、LangChain、Ollama、PyTorch、Keras、PySpark、Streamlit、JavaScript 等。
 - **平台与软件：** 生产环境中使用 GitHub、GCP Vertex AI、GCP BigQuery、Docker 和 Azure AI，并具备 AWS、Bitbucket、Snowflake、Databricks 及 DBT 的使用经验。

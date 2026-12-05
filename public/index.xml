@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>@copyright 2024 Bolin</copyright>
-    <lastBuildDate>Fri, 03 Jan 2025 10:10:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>李波霖</title>
+      <link>http://localhost:1313/resume/zh/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/resume/zh/</guid>
+      <description>libolin11203203@gmail.</description>
+    </item>
+    <item>
+      <title>📎 Useful Links</title>
+      <link>http://localhost:1313/about/useful_links/</link>
+      <pubDate>Sat, 25 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/useful_links/</guid>
+      <description>Useful links for reviewing or contamplations.</description>
+    </item>
     <item>
       <title>Generative AI Development Strategies and Patterns</title>
       <link>http://localhost:1313/exploring/gen_ai_strategy/</link>
@@ -57,13 +71,6 @@
       <pubDate>Tue, 02 Jul 2024 12:16:56 -0400</pubDate>
       <guid>http://localhost:1313/developing/interactive_visual/</guid>
       <description>There are some methods to integrate visualizations into a self-hosted Hugo website.</description>
-    </item>
-    <item>
-      <title>📎 Some Useful Links</title>
-      <link>http://localhost:1313/about/useful_links/</link>
-      <pubDate>Tue, 25 Jan 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/about/useful_links/</guid>
-      <description>Useful links for reviewing or contamplations.</description>
     </item>
   </channel>
 </rss>
