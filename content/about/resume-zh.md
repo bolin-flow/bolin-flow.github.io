@@ -29,17 +29,22 @@ timelineTitle = "项目时间线"
 +++
 
 <!-- 联系方式两端对齐，简介与简历卡片保持相同宽度，并在屏幕较窄时自动换行。 -->
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0rem 1rem; margin-inline-start: 0.2rem; padding-top: 0rem;">
-<p style="flex-basis: 100%; margin: 0;font-weight:400;">9年企业级数据科学应用与大数据算法工程经验，带领数据科学AI团队、数据工程师和软件工程师，为银行、保险和航空企业交付人工智能解决方案，推动人工智能应用与机器学习算法在复杂商业环境中落地。</p>
-  <a href="http://www.linkedin.com/in/bolinli">LinkedIn</a>
-  <a href="https://github.com/bolin0812">GitHub</a>
-  <a href="mailto:libolin11203203@gmail.com">libolin11203203@gmail.com</a>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; margin-inline-start: 0.2rem; padding-top: 0rem;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; width: 100%;">
+<a href="mailto:libolin11203203@gmail.com">libolin11203203@gmail.com</a>
+<a href="http://www.linkedin.com/in/bolinli">LinkedIn</a>
+<a href="https://github.com/bolin0812">GitHub</a>
+<hr style="flex-basis: 100%; margin: 0.25rem 0 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
+  
 </div>
 
+<p style="flex-basis: 100%; margin: 0;font-weight:400;">拥有9年企业级数据科学与大数据算法工程经验，曾带领数据科学家、数据工程师和软件工程师，为银行、保险及航空企业开发人工智能解决方案。擅长将复杂业务问题转化为可衡量的建模目标，并将模型融入企业决策与运营流程，让人工智能持续为业务创造价值。</p>
+</div>
 
 ## 工作经历
 
-### <span class="resume-link-look">Zinnia 金融科技</span>
+### <span class="resume-link-look">Zinnia 金融科技公司</span>
+
 <!-- ### [Zinnia 金融科技](https://zinnia.com/topics/ai-and-automation)  -->
 <div class="resume-position">
   <strong>首席数据科学家|机器学习方向 &nbsp;•&nbsp; Principal Data Scientist</strong>
@@ -47,16 +52,18 @@ timelineTitle = "项目时间线"
 </div>
 
 <div class="resume-card">
-  <ul>
-    <li>率领数据科学和工程团队面向多个保险呼叫中心开发并部署通话主题模型，实现通话分类、主题提取和摘要生成。</li>
-    <li>处理多个公司海量语音数据，自动识别归类客户意图，开发意图识别与应答模型，为客服团队构建人工智能系统。</li>
-    <li>面向保险客服业务和内部培训场景，开发基于RAG的问答辅助应用，结合关键词模型和LLM，提高相关性降低幻觉风险。</li>
-    <li>利用通话语音数据分析情绪唤醒度和客户、客服的情绪状态，为服务质量评估提供辅助指标。</li>
-    <li>与产品经理及管理团队明确项目范围和评估基线，协同软件及数据工程团队完成模型部署、监控和维护。</li>
-  </ul>
+<ul>
+  <li>带领数据科学与工程团队，为多家保险呼叫中心开发、优化并部署通话主题模型，实现通话自动分类、关键主题提取和摘要生成。</li>
+  <li>与管理团队和产品经理明确项目范围、业务需求与评估基线，并协同软件工程师及数据工程师完成模型上线、运行监控和持续维护。</li>
+  <li>基于多家保险公司的大规模通话数据，开发客户意图识别与应答辅助模型，结合生成式模型与主题模型提取关键诉求、提高意图归类准确性，并为客服人员提供应答参考。</li>
+  <li>面向金融虚拟助手、保险客服和内部培训场景，开发基于检索增强生成（RAG）的问答助手。将内部资料向量化，对比多种向量化与检索方案，并结合关键词模型优化检索效果，显著提升模型的回答质量。</li>
+  <li>与客服及培训团队梳理工作流程，将重复性的历史通话文本处理步骤自动化，帮助分析师从中更高效地提炼业务洞察。</li>
+  <li>基于通话语音开发情绪唤醒度模型，分析客户与客服人员的情绪状态及唤醒程度，为客服服务质量评估提供参考指标。</li>
+</ul>
 </div>
 
 ### <span class="resume-link-look">加拿大国家银行</span>
+
 <!-- ### [加拿大国家银行](https://aws.amazon.com/cn/solutions/case-studies/nbc-bedrock/) -->
 <div class="resume-position">
   <strong>高级数据科学家/算法工程师 &nbsp;•&nbsp; Senior AI Scientist</strong>
@@ -65,14 +72,15 @@ timelineTitle = "项目时间线"
 
 <div class="resume-card">
  <ul>
-<li> 面向金融、运营、财务、信贷等团队开展 AI 项目，参与高风险模型验证及全银行 AI 治理规范建设</li>
-<li>为模型监控系统设计并部署统计指标，训练视觉模型，对数据漂移、模型性能漂移及异常变化进行预警。</li>
-<li>为房贷业务团队开发并落地混合建模方案，为金融交易团队优化视觉模型，用于评估目标上市企业的客流量。</li>
-<li>参与财务对账系统和模型的相关专利工作，指导初级数据科学家开展项目规划、实验设计及代码审查。</li>
+  <li>与金融、运营、财务及信贷团队合作开展 AI 项目，参与高风险模型验证及全银行人工智能治理规范的制定。</li>
+  <li>为模型监控系统设计并部署统计指标，结合视觉模型，对数据漂移、模型性能变化及其他异常情况进行预警。</li>
+  <li>为房贷团队开发并部署混合建模方案，并为金融交易团队优化视觉模型，用于估算目标上市公司的客流量。</li>
+  <li>参与财务对账系统及相关模型的专利工作，指导初级数据科学家开展项目规划、实验设计与代码审查。</li>
 </ul>
 </div>
 
 ### <span class="resume-link-look">加拿大国家银行</span>
+
 <!-- 职位靠左、日期靠右；空间不足时自动换行。 -->
 <div class="resume-position">
   <strong>数据科学家/算法工程师 &nbsp;•&nbsp; AI Scientist</strong>
@@ -81,11 +89,11 @@ timelineTitle = "项目时间线"
 
 <div class="resume-card">
  <ul>
-<li>面向数百万笔银行交易的对账需求，研究文本向量化、相似度计算和聚类方法。</li>
-<li>设计并优化规则混合聚类模型，集成至银行对账系统，并持续监控和改进模型表现。</li>
-<li>面向已违约贷款构建信用风险模型，基于模型结果为不同违约贷款制定相应催收策略。</li>
-<li>交付运营流程挖掘解决方案，优化运营团队工作流，并为内部运营团队识别瓶颈。</li>
-<li>领导多个项目的模型开发与优化，监控模型表现，制定迭代和改进工作。</li>
+<li>针对数百万笔银行交易数据的对账需求，研究交易数据的向量化、相似度计算与聚类方法。</li>
+ <li>设计并优化结合业务规则与聚类算法的模型，将其集成到银行对账系统，并持续监控和改进模型表现。</li>
+<li>针对已违约贷款开发信用风险模型，并依据模型风险评估结果制定差异化催收策略。</li>
+ <li>开发并交付流程挖掘方案，帮助运营团队识别业务瓶颈，优化工作流程。</li>
+  <li>主导多个项目的模型开发与优化，根据模型监控结果确定改进方向，推进模型迭代。</li>
 </ul>
 </div>
 
@@ -98,14 +106,15 @@ timelineTitle = "项目时间线"
 
 <div class="resume-card">
  <ul>
-<li>开发航班运力预测模型，对飞机载荷及相关重量指标进行预测，为货运舱位分配提供数据支持。</li>
-<li>处理数据库千万条航班历史数据，将分析程序部署至生产环境，并对影响预测结果的关键因素开展分析。</li>
-  <li>集成用于监控和可视化数据质量的脚本，并将优化后的异常值检测模块集成到预测系统中。</li>
-  <li>实现数据处理和数据可视化仪表盘的自动生成，大幅提升货运调度团队的工作效率。</li>
+<li>开发航班运力预测模型，预测各航班的载荷及可用货运运力，为货运舱位分配提供依据。</li>
+<li>处理千万级历史航班记录，将航班数据分析程序部署至生产环境，并分析影响预测结果的关键因素。</li>
+<li>在预测系统中集成数据质量监控与可视化功能，并优化异常值检测模块。</li>
+ <li>搭建自动化数据处理流程，将航班数据整理与可视化仪表盘生成串联起来，减少人工汇总和制表工作，大幅提高货运调度团队的工作效率。</li>
   </ul>
 </div>
 
 ## 技能工具
+
 <div class="resume-card">
   <div class="resume-skill-grid">
     <div class="resume-skill-group">
@@ -127,28 +136,31 @@ timelineTitle = "项目时间线"
   </div>
 </div>
 
-
 ## 学术经验
 
 <div class="resume-card">
 
 <div class="resume-position" style="margin-bottom: 0.15rem;">
-  <strong>研讨嘉宾 &nbsp;•&nbsp; Guest Speaker</strong>
+  <strong>特邀研讨嘉宾 &nbsp;•&nbsp; Guest Speaker</strong>
   <span>2023年6月</span>
 </div>
-<p>受邀参加麦吉尔大学举办的CIREQ大数据和人工智能学术会议 <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">CIREQ Interdisciplinary Conference</a>。在大会闭幕专题讨论中，和其他嘉宾探讨数据科学和AI在业界与学界的不同应用和差异。</p>
+<p>
+  以加拿大国家银行高级 AI 科学家的身份，受邀参加在麦吉尔大学举行的
+  <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">首届 CIREQ 大数据与人工智能跨学科学术会议</a>。
+  在闭幕专题讨论中，与麦吉尔大学政治经济学教授、魁北克储蓄投资集团（CDPQ）固定收益量化分析董事总经理同台交流。结合银行业的数据科学实践，探讨数据科学与人工智能在学术研究和企业应用中的不同目标、应用方式与实际约束。
+</p>
 
 <div class="resume-position" style="margin-bottom: 0.15rem;">
   <strong>研究助理 &nbsp;•&nbsp; Research Assistant</strong>
   <span>2017-2018</span>
 </div>
-<p>与JMSB商学院教授合作开展定量研究，参与实验、分析问卷数据并解释模型结果。设计数据可视化方案，开发交互式图表，呈现研究发现。</p>
+<p>与康考迪亚大学约翰·莫尔森商学院（JMSB）教授合作开展定量研究，参与实验实施、问卷数据分析和统计模型结果解读，并设计和开发交互式图表，展示研究发现。</p>
 
 <div class="resume-position" style="margin-bottom: 0.15rem;">
   <strong>康考迪亚大学 • Concordia university </strong>
   <span>2016-2018</span>
 </div>
-<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，CGPA 3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
-<p style="margin-top: 0;">论文探讨引入情感分析指标和机器学习方法对时间序列预测准确性的影响。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
+<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，累计平均绩点（CGPA）为 3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
+<p style="margin-top: 0;"> 硕士论文以消费者投诉文本为基础，检验情感分析指标能否提高产品安全事件的预测准确性，并比较向量自回归模型（VAR）与长短期记忆网络（LSTM）的预测表现。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
 
 </div>
