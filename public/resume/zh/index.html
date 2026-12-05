@@ -17,8 +17,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="rgb(255,255,255)" />
   
-  <title>李波霖 &middot; 🐾  🛖  🐾 </title>
-    <meta name="title" content="李波霖 &middot; 🐾  🛖  🐾 " />
+  <title>李波霖 Draft &middot; 🐾  🛖  🐾 </title>
+    <meta name="title" content="李波霖 Draft &middot; 🐾  🛖  🐾 " />
   
   
   
@@ -97,7 +97,7 @@
   
   <meta property="og:url" content="http://localhost:1313/resume/zh/">
   <meta property="og:site_name" content=":paw_prints:  🛖  :paw_prints: ">
-  <meta property="og:title" content="李波霖">
+  <meta property="og:title" content="李波霖 Draft">
   <meta property="og:description" content="Bolin Li 的个人简历，以及数据科学、AI 与创意编程相关的作品。">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
@@ -107,7 +107,7 @@
 
   
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="李波霖">
+  <meta name="twitter:title" content="李波霖 Draft">
   <meta name="twitter:description" content="Bolin Li 的个人简历，以及数据科学、AI 与创意编程相关的作品。">
 
   
@@ -116,10 +116,10 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "articleSection": "👋 Hello!",
-    "name": "李波霖",
-    "headline": "李波霖",
+    "name": "李波霖 Draft",
+    "headline": "李波霖 Draft",
     "description": "Bolin Li 的个人简历，以及数据科学、AI 与创意编程相关的作品。",
-    "abstract": "libolin11203203@gmail.",
+    "abstract": "9年企业级数据科学应用与大数据算法工程经验，带领数据科学AI团队、数据工程师和软件工程师，为银行、保险和航空企业交付人工智能解决方案，推动人工智能应用与机器学习算法在复杂商业环境中落地。",
     "inLanguage": "en",
     "url" : "http:\/\/localhost:1313\/resume\/zh\/",
     "author" : {
@@ -135,7 +135,7 @@
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "126"
+    "wordCount": "134"
   }
   </script>
 
@@ -182,17 +182,85 @@
 
 
   <style>
+     
+    #main-content section.prose > div:last-child > hr.resume-contact-divider {
+      margin-block: 0.25rem 1rem;
+      margin-inline: 0;
+      border: 0;
+      border-top: 1px solid rgba(128, 128, 128, 0.45);
+    }
+     
+    #main-content section.prose > div:last-child > h2 {
+      font-size: 1.7em;
+      font-weight: 900;
+      -webkit-text-stroke: 0.6px currentColor;
+    }
+     
+    #main-content section.prose > div:last-child > h2 ~ :not(h2) {
+      margin-inline-start: 1.5rem;
+    }
+     
+    .resume-position {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.25rem 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .resume-card > .resume-position + p {
+      margin-top: 0;
+    }
+    .prose a.resume-text-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+    }
+    .prose a.resume-text-link:hover {
+      color: inherit;
+      background-color: transparent;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+      text-decoration-thickness: 2px;
+      cursor: pointer;
+    }
     .resume-card {
       background: rgba(153, 151, 154, 0.12);
       border-radius: 0.5rem;
-      padding: 0.2rem 1.25rem;
+      padding: 1.2rem 1.25rem;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
       transition: box-shadow 0.2s ease;
     }
     .resume-card:hover {
       box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
     }
-    .resume-card ul { margin: 0; }
+    .resume-card ul { margin: 3; }
+      .resume-skill-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+   .resume-skill-group strong {
+      display: block;
+      line-height: 1.2;
+    }
+    .resume-skill-group p {
+      margin: 0;
+    }
+     
+    .resume-link-look {
+      color: var(--tw-prose-links);
+      text-decoration: underline;
+      text-decoration-color: rgba(var(--color-primary-300), 1);
+      font-weight: 500;
+    }
+    .dark .resume-link-look { text-decoration-color: rgba(var(--color-neutral-600), 1); }
+    .resume-link-look:hover {
+      color: rgba(var(--color-neutral), 1);
+      text-decoration: none;
+      background-color: rgba(var(--color-primary-600), 1);
+      border-radius: 0.09rem;
+    }
   </style>
 
 
@@ -207,6 +275,7 @@
       #main-content section.prose > div:has(> .toc) {
          
         flex: 0 0 17rem;
+        margin-inline-start: auto;
       }
     }
   </style>
@@ -478,7 +547,7 @@
     <header class="max-w-prose">
       
       <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
-        李波霖
+        李波霖 Draft
       </h1>
       
       
@@ -496,21 +565,16 @@
   <div class="border-s border-dotted border-neutral-300 py-2 ps-5 dark:border-neutral-600">
     <nav id="TableOfContents">
   <ul>
-    <li><a href="#-工作经历">📂 工作经历</a>
+    <li><a href="#工作经历">工作经历</a>
       <ul>
-        <li><a href="#zinnia-金融科技httpszinniacom"><a href="https://zinnia.com/">Zinnia 金融科技</a></a></li>
-        <li><a href="#加拿大国家银行">加拿大国家银行</a></li>
-        <li><a href="#加拿大国家银行-1">加拿大国家银行</a></li>
-        <li><a href="#加拿大航空">加拿大航空</a></li>
+        <li><a href="#span-classresume-link-lookzinnia-金融科技span"><span class="resume-link-look">Zinnia 金融科技</span></a></li>
+        <li><a href="#span-classresume-link-look加拿大国家银行span"><span class="resume-link-look">加拿大国家银行</span></a></li>
+        <li><a href="#span-classresume-link-look加拿大国家银行span-1"><span class="resume-link-look">加拿大国家银行</span></a></li>
+        <li><a href="#span-classresume-link-look加拿大航空span"><span class="resume-link-look">加拿大航空</span></a></li>
       </ul>
     </li>
-    <li><a href="#-学术经验">📚 学术经验</a>
-      <ul>
-        <li><a href="#康考迪亚大学--约翰莫尔森商学院john-molson-school-of-businesshttpswwwconcordiacajmsbhtml">康考迪亚大学 · <a href="https://www.concordia.ca/jmsb.html">约翰·莫尔森商学院（John Molson School of Business）</a></a></li>
-        <li><a href="#天津科技大学">天津科技大学</a></li>
-      </ul>
-    </li>
-    <li><a href="#-技能工具箱">🧰 技能工具箱</a></li>
+    <li><a href="#技能工具">技能工具</a></li>
+    <li><a href="#学术经验">学术经验</a></li>
   </ul>
 </nav>
   </div>
@@ -520,25 +584,32 @@
         </div>
       
       <div class="min-h-0 min-w-0 max-w-prose grow">
-        <!-- 联系方式两端对齐，屏幕较窄时自动换行。 -->
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem;">
-  <span><a href="mailto:libolin11203203@gmail.com">libolin11203203@gmail.com</a></span>
+        <!-- 联系方式两端对齐，简介与简历卡片保持相同宽度，并在屏幕较窄时自动换行。 -->
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0rem 1rem; margin-inline-start: 0.2rem; padding-top: 0rem;">
+<p style="flex-basis: 100%; margin: 0;font-weight:400;">9年企业级数据科学应用与大数据算法工程经验，带领数据科学AI团队、数据工程师和软件工程师，为银行、保险和航空企业交付人工智能解决方案，推动人工智能应用与机器学习算法在复杂商业环境中落地。</p>
   <a href="http://www.linkedin.com/in/bolinli">LinkedIn</a>
   <a href="https://github.com/bolin0812">GitHub</a>
+  <a href="mailto:libolin11203203@gmail.com">libolin11203203@gmail.com</a>
 </div>
-<h2 id="-工作经历" class="relative group">📂 工作经历 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#-%e5%b7%a5%e4%bd%9c%e7%bb%8f%e5%8e%86" aria-label="Anchor">#</a></span></h2><h3 id="zinnia-金融科技httpszinniacom" class="relative group"><a href="https://zinnia.com/" target="_blank" rel="noreferrer">Zinnia 金融科技</a> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#zinnia-%e9%87%91%e8%9e%8d%e7%a7%91%e6%8a%80httpszinniacom" aria-label="Anchor">#</a></span></h3><p>首席数据科学家（Principal Data Scientist）</p>
-<p>2023年11月</p>
+<h2 id="工作经历" class="relative group">工作经历 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%b7%a5%e4%bd%9c%e7%bb%8f%e5%8e%86" aria-label="Anchor">#</a></span></h2><h3 id="span-classresume-link-lookzinnia-金融科技span" class="relative group"><span class="resume-link-look">Zinnia 金融科技</span> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#span-classresume-link-lookzinnia-%e9%87%91%e8%9e%8d%e7%a7%91%e6%8a%80span" aria-label="Anchor">#</a></span></h3><!-- ### [Zinnia 金融科技](https://zinnia.com/topics/ai-and-automation)  -->
+<div class="resume-position">
+  <strong>首席数据科学家|机器学习方向 &nbsp;•&nbsp; Principal Data Scientist</strong>
+  <span>2023年11月</span>
+</div>
 <div class="resume-card">
   <ul>
-    <li>面向保险呼叫中心开发并部署通话主题模型，实现通话分类、主题提取和摘要生成。</li>
-    <li>处理海量语音数据，识别客户意图，开发意图识别与应答模型，为客服提供应答建议。</li>
-    <li>面向金融虚拟助手及客服场景，开发基于 RAG 的问答应用，结合关键词模型和 LLM，降低生成幻觉的风险。</li>
+    <li>率领数据科学和工程团队面向多个保险呼叫中心开发并部署通话主题模型，实现通话分类、主题提取和摘要生成。</li>
+    <li>处理多个公司海量语音数据，自动识别归类客户意图，开发意图识别与应答模型，为客服团队构建人工智能系统。</li>
+    <li>面向保险客服业务和内部培训场景，开发基于RAG的问答辅助应用，结合关键词模型和LLM，提高相关性降低幻觉风险。</li>
     <li>利用通话语音数据分析情绪唤醒度和客户、客服的情绪状态，为服务质量评估提供辅助指标。</li>
     <li>与产品经理及管理团队明确项目范围和评估基线，协同软件及数据工程团队完成模型部署、监控和维护。</li>
   </ul>
 </div>
-<h3 id="加拿大国家银行" class="relative group">加拿大国家银行 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%8a%a0%e6%8b%bf%e5%a4%a7%e5%9b%bd%e5%ae%b6%e9%93%b6%e8%a1%8c" aria-label="Anchor">#</a></span></h3><p>高级 AI 数据科学家（Senior AI Scientist）</p>
-<p>2021.02 – 2023.11</p>
+<h3 id="span-classresume-link-look加拿大国家银行span" class="relative group"><span class="resume-link-look">加拿大国家银行</span> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#span-classresume-link-look%e5%8a%a0%e6%8b%bf%e5%a4%a7%e5%9b%bd%e5%ae%b6%e9%93%b6%e8%a1%8cspan" aria-label="Anchor">#</a></span></h3><!-- ### [加拿大国家银行](https://aws.amazon.com/cn/solutions/case-studies/nbc-bedrock/) -->
+<div class="resume-position">
+  <strong>高级数据科学家/算法工程师 &nbsp;•&nbsp; Senior AI Scientist</strong>
+  <span>2021.02 – 2023.11</span>
+</div>
 <div class="resume-card">
  <ul>
 <li> 面向金融、运营、财务、信贷等团队开展 AI 项目，参与高风险模型验证及全银行 AI 治理规范建设</li>
@@ -547,40 +618,70 @@
 <li>参与财务对账系统和模型的相关专利工作，指导初级数据科学家开展项目规划、实验设计及代码审查。</li>
 </ul>
 </div>
-<h3 id="加拿大国家银行-1" class="relative group">加拿大国家银行 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%8a%a0%e6%8b%bf%e5%a4%a7%e5%9b%bd%e5%ae%b6%e9%93%b6%e8%a1%8c-1" aria-label="Anchor">#</a></span></h3><p>AI 数据科学家（AI Scientist）</p>
-<p>2019.02 – 2021.02</p>
-<ul>
+<h3 id="span-classresume-link-look加拿大国家银行span-1" class="relative group"><span class="resume-link-look">加拿大国家银行</span> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#span-classresume-link-look%e5%8a%a0%e6%8b%bf%e5%a4%a7%e5%9b%bd%e5%ae%b6%e9%93%b6%e8%a1%8cspan-1" aria-label="Anchor">#</a></span></h3><!-- 职位靠左、日期靠右；空间不足时自动换行。 -->
+<div class="resume-position">
+  <strong>数据科学家/算法工程师 &nbsp;•&nbsp; AI Scientist</strong>
+  <span>2019.02 – 2021.02</span>
+</div>
+<div class="resume-card">
+ <ul>
 <li>面向数百万笔银行交易的对账需求，研究文本向量化、相似度计算和聚类方法。</li>
 <li>设计并优化规则混合聚类模型，集成至银行对账系统，并持续监控和改进模型表现。</li>
 <li>面向已违约贷款构建信用风险模型，基于模型结果为不同违约贷款制定相应催收策略。</li>
 <li>交付运营流程挖掘解决方案，优化运营团队工作流，并为内部运营团队识别瓶颈。</li>
 <li>领导多个项目的模型开发与优化，监控模型表现，制定迭代和改进工作。</li>
 </ul>
-<h3 id="加拿大航空" class="relative group">加拿大航空 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%8a%a0%e6%8b%bf%e5%a4%a7%e8%88%aa%e7%a9%ba" aria-label="Anchor">#</a></span></h3><p>运力管理分析师（Capacity Management Analyst）</p>
-<p>2018.05 – 2019.05</p>
-<ul>
+</div>
+<h3 id="span-classresume-link-look加拿大航空span" class="relative group"><span class="resume-link-look">加拿大航空</span> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#span-classresume-link-look%e5%8a%a0%e6%8b%bf%e5%a4%a7%e8%88%aa%e7%a9%baspan" aria-label="Anchor">#</a></span></h3><div class="resume-position">
+  <strong>运力管理分析师 &nbsp;•&nbsp; Capacity Management Analyst</strong>
+  <span>2018.05 – 2019.05</span>
+</div>
+<div class="resume-card">
+ <ul>
 <li>开发航班运力预测模型，对飞机载荷及相关重量指标进行预测，为货运舱位分配提供数据支持。</li>
 <li>处理数据库千万条航班历史数据，将分析程序部署至生产环境，并对影响预测结果的关键因素开展分析。</li>
-<li>集成用于监控和可视化数据质量的脚本，并将优化后的异常值检测模块集成到预测系统中。</li>
-<li>实现数据处理和数据可视化仪表盘的自动生成，大幅提升货运调度团队的工作效率。</li>
-</ul>
-<h2 id="-学术经验" class="relative group">📚 学术经验 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#-%e5%ad%a6%e6%9c%af%e7%bb%8f%e9%aa%8c" aria-label="Anchor">#</a></span></h2><h3 id="康考迪亚大学--约翰莫尔森商学院john-molson-school-of-businesshttpswwwconcordiacajmsbhtml" class="relative group">康考迪亚大学 · <a href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noreferrer">约翰·莫尔森商学院（John Molson School of Business）</a> <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%ba%b7%e8%80%83%e8%bf%aa%e4%ba%9a%e5%a4%a7%e5%ad%a6--%e7%ba%a6%e7%bf%b0%e8%8e%ab%e5%b0%94%e6%a3%ae%e5%95%86%e5%ad%a6%e9%99%a2john-molson-school-of-businesshttpswwwconcordiacajmsbhtml" aria-label="Anchor">#</a></span></h3><p>2016 – 2018 · 定量营销理学硕士 · CGPA 3.91</p>
-<p>统计建模 | 文本挖掘 | 行为学研究</p>
-<ul>
-<li>运用统计建模和机器学习技术，与教授开展<a href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noreferrer">研究项目</a>，参与学术研讨会。</li>
-<li>研究论文重点探讨引入情感分析指标和机器学习对时间序列预测的准确性的影响。</li>
-</ul>
-<h3 id="天津科技大学" class="relative group">天津科技大学 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%a4%a9%e6%b4%a5%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%a6" aria-label="Anchor">#</a></span></h3><p>2011 – 2015 · 经济学学士学位 · GPA 88/100</p>
-<ul>
-<li>获得经济学学士学位，院系排名 3/113，获评优秀毕业生、优秀毕业论文。</li>
-<li>曾获数学建模竞赛奖、人民政府奖学金、王克昌突出贡献奖等。</li>
-</ul>
-<h2 id="-技能工具箱" class="relative group">🧰 技能工具箱 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#-%e6%8a%80%e8%83%bd%e5%b7%a5%e5%85%b7%e7%ae%b1" aria-label="Anchor">#</a></span></h2><ul>
-<li><strong>数据科学项目：</strong> AI客服系统、AI培训系统、语言意图识别、分层主题模型、财务对账模型、数据监控系统、信用风险、数据漂移检测、抵押贷款续约以及视觉目标检测等。</li>
-<li><strong>机器学习与统计方法：</strong> Sentence Transformers、降维、聚类算法、分类模型、定制回归模型、时间序列预测、预训练大型模型微调、统计检验等。</li>
-<li><strong>工具与库：</strong> 使用 uv、Pytest 和 pre-commit 开发 Python 库，并与工程师协作进行容器化及部署工作；开发运用 BERTopic、KeyBERT、LlamaIndex、LangChain、Ollama、PyTorch、Keras、PySpark、Streamlit、JavaScript 等。</li>
-<li><strong>平台与软件：</strong> 生产环境中使用 GitHub、GCP Vertex AI、GCP BigQuery、Docker 和 Azure AI，并具备 AWS、Bitbucket、Snowflake、Databricks 及 DBT 的使用经验。</li>
-</ul>
+  <li>集成用于监控和可视化数据质量的脚本，并将优化后的异常值检测模块集成到预测系统中。</li>
+  <li>实现数据处理和数据可视化仪表盘的自动生成，大幅提升货运调度团队的工作效率。</li>
+  </ul>
+</div>
+<h2 id="技能工具" class="relative group">技能工具 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e6%8a%80%e8%83%bd%e5%b7%a5%e5%85%b7" aria-label="Anchor">#</a></span></h2><div class="resume-card">
+  <div class="resume-skill-grid">
+    <div class="resume-skill-group">
+      <strong>数据科学项目</strong>
+      <p>AI 客服系统、AI 培训系统、语言意图识别、层级主题模型、财务对账模型、数据质量监控系统、信用风险预测、数据漂移检测、抵押贷款续约率、视觉目标检测等。</p>
+    </div>
+    <div class="resume-skill-group">
+      <strong>机器学习｜统计方法</strong>
+      <p>Sentence Transformers、数据降维、聚类算法、分类模型、定制回归模型、混合时间序列预测、预训练大型模型微调、统计检验等。</p>
+    </div>
+    <div class="resume-skill-group">
+      <strong>开发工具</strong>
+      <p>使用 uv、Pytest 和 pre-commit 开发定制化 Python library，并与工程师协作完成容器化及部署；使用 FastAPI、BERTopic、KeyBERT、LlamaIndex、LangChain、Ollama、PyTorch、Keras、PySpark、Streamlit、TypeScript 等。</p>
+    </div>
+    <div class="resume-skill-group">
+      <strong>平台与软件</strong>
+      <p>生产环境中使用 GitHub、GCP Vertex AI、GCP BigQuery、Docker 和 Azure AI，并具备 AWS、Bitbucket、Snowflake、Databricks 及 dbt 的使用经验。</p>
+    </div>
+  </div>
+</div>
+<h2 id="学术经验" class="relative group">学术经验 <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style="text-decoration-line: none !important;" href="#%e5%ad%a6%e6%9c%af%e7%bb%8f%e9%aa%8c" aria-label="Anchor">#</a></span></h2><div class="resume-card">
+<div class="resume-position" style="margin-bottom: 0.15rem;">
+  <strong>研讨嘉宾 &nbsp;•&nbsp; Guest Speaker</strong>
+  <span>2023年6月</span>
+</div>
+<p>受邀参加麦吉尔大学举办的CIREQ大数据和人工智能学术会议 <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">CIREQ Interdisciplinary Conference</a>。在大会闭幕专题讨论中，和其他嘉宾探讨数据科学和AI在业界与学界的不同应用和差异。</p>
+<div class="resume-position" style="margin-bottom: 0.15rem;">
+  <strong>研究助理 &nbsp;•&nbsp; Research Assistant</strong>
+  <span>2017-2018</span>
+</div>
+<p>与JMSB商学院教授合作开展定量研究，参与实验、分析问卷数据并解释模型结果。设计数据可视化方案，开发交互式图表，呈现研究发现。</p>
+<div class="resume-position" style="margin-bottom: 0.15rem;">
+  <strong>康考迪亚大学 • Concordia university </strong>
+  <span>2016-2018</span>
+</div>
+<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，CGPA 3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
+<p style="margin-top: 0;">论文探讨引入情感分析指标和机器学习方法对时间序列预测准确性的影响。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
+</div>
 
       </div>
     </section>

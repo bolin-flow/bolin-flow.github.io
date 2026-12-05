@@ -14,17 +14,85 @@
 {{/* 简历中的指定内容显示为卡片，鼠标悬停时加深阴影。 */}}
 {{ if .Params.resumeCards }}
   <style>
+    /* 分隔线与联系方式容器左右对齐。 */
+    #main-content section.prose > div:last-child > hr.resume-contact-divider {
+      margin-block: 0.25rem 1rem;
+      margin-inline: 0;
+      border: 0;
+      border-top: 1px solid rgba(128, 128, 128, 0.45);
+    }
+    /* 栏目标题：调整 font-size 和 font-weight 可改变大小及粗细。 */
+    #main-content section.prose > div:last-child > h2 {
+      font-size: 1.7em;
+      font-weight: 900;
+      -webkit-text-stroke: 0.6px currentColor;
+    }
+    /* 栏目标题之后的内容向右缩进。 */
+    #main-content section.prose > div:last-child > h2 ~ :not(h2) {
+      margin-inline-start: 1.5rem;
+    }
+    /* 职位与日期两端对齐，空间不足时换行。 */
+    .resume-position {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.25rem 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .resume-card > .resume-position + p {
+      margin-top: 0;
+    }
+    .prose a.resume-text-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+    }
+    .prose a.resume-text-link:hover {
+      color: inherit;
+      background-color: transparent;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+      text-decoration-thickness: 2px;
+      cursor: pointer;
+    }
     .resume-card {
       background: rgba(153, 151, 154, 0.12);
       border-radius: 0.5rem;
-      padding: 0.2rem 1.25rem;
+      padding: 1.2rem 1.25rem;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
       transition: box-shadow 0.2s ease;
     }
     .resume-card:hover {
       box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
     }
-    .resume-card ul { margin: 0; }
+    .resume-card ul { margin: 3; }
+      .resume-skill-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+   .resume-skill-group strong {
+      display: block;
+      line-height: 1.2;
+    }
+    .resume-skill-group p {
+      margin: 0;
+    }
+    /* 模仿主题链接的颜色和悬停效果，但不创建可点击的链接。 */
+    .resume-link-look {
+      color: var(--tw-prose-links);
+      text-decoration: underline;
+      text-decoration-color: rgba(var(--color-primary-300), 1);
+      font-weight: 500;
+    }
+    .dark .resume-link-look { text-decoration-color: rgba(var(--color-neutral-600), 1); }
+    .resume-link-look:hover {
+      color: rgba(var(--color-neutral), 1);
+      text-decoration: none;
+      background-color: rgba(var(--color-primary-600), 1);
+      border-radius: 0.09rem;
+    }
   </style>
 {{ end }}
 
@@ -39,6 +107,7 @@
       #main-content section.prose > div:has(> .toc) {
         /* 目录宽度；减小此值可以给正文更多空间。 */
         flex: 0 0 17rem;
+        margin-inline-start: auto;
       }
     }
   </style>
