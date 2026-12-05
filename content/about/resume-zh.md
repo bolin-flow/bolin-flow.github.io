@@ -147,8 +147,8 @@ timelineTitle = "项目时间线"
   <span>2023年6月</span>
 </div>
 <p>
-  以加拿大国家银行高级 AI 科学家的身份，受邀参加在麦吉尔大学举行的
-  <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">首届 CIREQ 大数据与人工智能跨学科学术会议</a>。
+  以加拿大国家银行高级AI科学家的身份，受邀参加在麦吉尔大学举行的
+  <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">CIREQ大数据与人工智能跨学科学术会议</a>。
   在闭幕专题讨论中，与麦吉尔大学政治经济学教授、魁北克储蓄投资集团（CDPQ）固定收益量化分析董事总经理同台交流。结合银行业的数据科学实践，探讨数据科学与人工智能在学术研究和企业应用中的不同目标、应用方式与实际约束。
 </p>
 
@@ -162,7 +162,7 @@ timelineTitle = "项目时间线"
   <strong>康考迪亚大学 • Concordia university </strong>
   <span>2016-2018</span>
 </div>
-<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，累计平均绩点（CGPA）为 3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
-<p style="margin-top: 0;"> 硕士论文以消费者投诉文本为基础，检验情感分析指标能否提高产品安全事件的预测准确性，并比较向量自回归模型（VAR）与长短期记忆网络（LSTM）的预测表现。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
+<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，累计平均绩点 CGPA 为3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
+<p style="margin-top: 0;"> 硕士论文以消费者投诉文本为基础，检验情感分析指标能否提高产品安全事件的预测准确性，并比较向量自回归模型与长短期记忆网络的预测表现。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
 
 </div>
