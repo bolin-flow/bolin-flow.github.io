@@ -40,7 +40,7 @@ timelineTitle = "项目时间线"
   
 </div>
 
-<p style="flex-basis: 100%; margin: 0;font-weight:400;">拥有9年企业级数据科学与大数据算法工程经验，曾带领数据科学家、数据工程师和软件工程师，为银行、保险及航空企业开发人工智能解决方案。擅长将复杂业务问题转化为可衡量的建模目标，并将模型融入企业决策与运营流程，让人工智能持续为业务创造价值。</p>
+<p style="flex-basis: 100%; margin: 0;font-weight:400;">9年企业级数据科学与大数据算法工程经验，带领数据科学团队、数据工程师和软件工程师，为银行、保险及航空企业开发人工智能解决方案。擅长将复杂业务问题转化为可优化的建模目标和可维护的数据管道，并将模型和程序融入企业决策与业务流程，让人工智能持续为业务创造价值。</p>
 </div>
 
 ## 工作经历
@@ -57,10 +57,10 @@ timelineTitle = "项目时间线"
 <ul>
   <li>带领数据科学与工程团队，为多家保险呼叫中心开发、优化并部署通话主题模型，实现通话自动分类、关键主题提取和摘要生成。</li>
   <li>与管理团队和产品经理明确项目范围、业务需求与评估基线，并协同软件工程师及数据工程师完成模型上线、运行监控和持续维护。</li>
-  <li>基于多家保险公司的大规模通话数据，开发客户意图识别与应答辅助模型，结合生成式模型与主题模型提取关键诉求、提高意图归类准确性，并为客服人员提供应答参考。</li>
+  <li>集合多家保险公司的海量通话数据，开发客户意图识别模型与应答辅助系统，结合生成式模型与主题模型提取客户关键诉求、提高意图归类准确性，并为服务人员提供应答参考。</li>
   <li>面向金融虚拟助手、保险客服和内部培训场景，开发基于检索增强生成（RAG）的问答助手。将内部资料向量化，对比多种向量化与检索方案，并结合关键词模型优化检索效果，显著提升模型的回答质量。</li>
   <li>与客服及培训团队梳理工作流程，将重复性的历史通话文本处理步骤自动化，帮助分析师从中更高效地提炼业务洞察。</li>
-  <li>基于通话语音开发情绪唤醒度模型，分析客户与客服人员的情绪状态及唤醒程度，为客服服务质量评估提供参考指标。</li>
+  <li>基于通话语音数据进一步开发情绪唤醒度模型，分析客户与客服人员的情绪状态及唤醒程度，为客服服务质量评估提供参考指标。</li>
 </ul>
 </div>
 
@@ -74,8 +74,8 @@ timelineTitle = "项目时间线"
 
 <div class="resume-card">
  <ul>
-  <li>与金融、运营、财务及信贷团队合作开展 AI 项目，参与高风险模型验证及全银行人工智能治理规范的制定。</li>
-  <li>为模型监控系统设计并部署统计指标，结合视觉模型，对数据漂移、模型性能变化及其他异常情况进行预警。</li>
+  <li>与金融、运营、财务及信贷团队合作开展人工智能项目，参与高风险模型验证及全银行人工智能治理规范的制定。</li>
+  <li>为全银行设计模型数据监控系统，部署质量监控指标，结合视觉模型，对数据漂移、模型性能变化及其他异常情况进行预警。</li>
   <li>为房贷团队开发并部署混合建模方案，并为金融交易团队优化视觉模型，用于估算目标上市公司的客流量。</li>
   <li>参与财务对账系统及相关模型的专利工作，指导初级数据科学家开展项目规划、实验设计与代码审查。</li>
 </ul>
@@ -115,6 +115,41 @@ timelineTitle = "项目时间线"
   </ul>
 </div>
 
+## 学术经验
+
+<div class="resume-card">
+
+<div class="resume-position" style="margin-bottom: 0.15rem;">
+  <strong>特邀研讨嘉宾 &nbsp;•&nbsp; Guest Speaker</strong>
+  <span>2023年6月</span>
+</div>
+<p>
+  以加拿大国家银行高级AI科学家的身份，受邀参加在麦吉尔大学举行的
+  <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">CIREQ大数据与人工智能跨学科学术会议</a>。
+  在闭幕专题讨论中，与麦吉尔大学经济学教授、魁北克储蓄投资集团（CDPQ）固定收益量化分析董事经理同台交流。结合银行业的数据科学实践，探讨数据科学与人工智能在学术研究和金融业应用中的不同目标、应用方式与实际约束。
+</p>
+
+<div class="resume-position" style="margin-bottom: 0.15rem;">
+  <strong>研究助理 &nbsp;•&nbsp; Research Assistant</strong>
+  <span>2017-2018</span>
+</div>
+<p>与康考迪亚大学约翰·莫尔森商学院（JMSB）教授合作开展定量研究，参与实验实施、问卷数据分析和统计模型结果解读，并设计和开发交互式图表，展示研究发现。</p>
+
+<div class="resume-position" style="margin-bottom: 0.25rem;">
+  <strong>康考迪亚大学 • Concordia university </strong>
+  <span>2016-2018</span>
+</div>
+<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士 MSc Degree CGPA:3.91 研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
+<p style="margin-top: 0;"> 硕士论文以消费者投诉文本为基础，检验情感分析指标能否提高产品安全事件的预测准确性，并比较向量自回归模型与长短期记忆神经网络模型的预测表现。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
+
+<div class="resume-position" style="margin-bottom: 0;">
+  <strong>天津科技大学 • 经济学学士学位</strong>
+  <span>2011-2015</span>
+</div>
+<p>平均绩点88/100，院系排名3/113，曾获优秀毕业生、优秀毕业论文、天津人民政府奖学金、王克昌突出贡献奖等。</p>
+
+</div>
+
 ## 技能工具
 
 <div class="resume-card">
@@ -136,33 +171,4 @@ timelineTitle = "项目时间线"
       <p>生产环境中使用 GitHub、GCP Vertex AI、GCP BigQuery、Docker 和 Azure AI，并具备 AWS、Bitbucket、Snowflake、Databricks 及 dbt 的使用经验。</p>
     </div>
   </div>
-</div>
-
-## 学术经验
-
-<div class="resume-card">
-
-<div class="resume-position" style="margin-bottom: 0.15rem;">
-  <strong>特邀研讨嘉宾 &nbsp;•&nbsp; Guest Speaker</strong>
-  <span>2023年6月</span>
-</div>
-<p>
-  以加拿大国家银行高级AI科学家的身份，受邀参加在麦吉尔大学举行的
-  <a class="resume-text-link" href="https://cireqmontreal.com/en/1st-cireq-interdisciplinary-conference-on-big-data-and-artificial-intelligence/" target="_blank" rel="noopener noreferrer">CIREQ大数据与人工智能跨学科学术会议</a>。
-  在闭幕专题讨论中，与麦吉尔大学政治经济学教授、魁北克储蓄投资集团（CDPQ）固定收益量化分析董事总经理同台交流。结合银行业的数据科学实践，探讨数据科学与人工智能在学术研究和企业应用中的不同目标、应用方式与实际约束。
-</p>
-
-<div class="resume-position" style="margin-bottom: 0.15rem;">
-  <strong>研究助理 &nbsp;•&nbsp; Research Assistant</strong>
-  <span>2017-2018</span>
-</div>
-<p>与康考迪亚大学约翰·莫尔森商学院（JMSB）教授合作开展定量研究，参与实验实施、问卷数据分析和统计模型结果解读，并设计和开发交互式图表，展示研究发现。</p>
-
-<div class="resume-position" style="margin-bottom: 0.15rem;">
-  <strong>康考迪亚大学 • Concordia university </strong>
-  <span>2016-2018</span>
-</div>
-<p style="margin-bottom: 0.25rem;">毕业于康考迪亚大学 <a class="resume-text-link" href="https://www.concordia.ca/jmsb.html" target="_blank" rel="noopener noreferrer">John Molson School of Business</a>，获定量营销方向研究型理学硕士学 MSc，累计平均绩点 CGPA 为3.91。研究聚焦消费者行为，运用统计建模与机器学习研究消费者行为。</p>
-<p style="margin-top: 0;"> 硕士论文以消费者投诉文本为基础，检验情感分析指标能否提高产品安全事件的预测准确性，并比较向量自回归模型与长短期记忆网络的预测表现。研究成果在第 41 届 <a class="resume-text-link" href="https://info.informs.org/hubfs/Program_Archives/ISMS/2019%20Marketing%20Science%20Program%20PDF.pdf" target="_blank" rel="noopener noreferrer">INFORMS Marketing Science</a> 学术会议的机器学习分会上展示。</p>
-
 </div>
